@@ -74,7 +74,7 @@ export default function Header({ data }: HeaderProps) {
                     {item.label}
                     <ChevronDown className="w-4 h-4 transition-transform duration-200 group-hover:rotate-180" />
                   </Link>
-                  <div className="invisible opacity-0 translate-y-1 group-hover:visible group-hover:opacity-100 group-hover:translate-y-0 transition-all duration-200 absolute left-0 top-full pt-2.5 w-64">
+                  <div className="invisible opacity-0 translate-y-1 group-hover:visible group-hover:opacity-100 group-hover:translate-y-0 transition-all duration-200 absolute left-0 top-full pt-2.5 w-52">
                     <div className="bg-white rounded-xl shadow-xl border border-slate-100 p-1.5">
                       {item.children.map((child) =>
                         child.children && child.children.length > 0 ? (
@@ -107,7 +107,7 @@ export default function Header({ data }: HeaderProps) {
                             className="flex items-center justify-between px-3.5 py-2.5 rounded-lg text-sm font-medium text-slate-700 hover:bg-[#eef7f6] hover:text-[#0f766e] transition-colors"
                           >
                             <span>{child.label}</span>
-                            <ArrowRight className="w-3.5 h-3.5 opacity-0 -translate-x-1 group-hover:opacity-60 transition-all" />
+                            <span className="w-1.5 h-1.5 rounded-full bg-[#0f766e] opacity-0 scale-0 group-hover:opacity-100 group-hover:scale-100 transition-all duration-200" />
                           </Link>
                         )
                       )}
