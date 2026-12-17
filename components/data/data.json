@@ -1,0 +1,1774 @@
+{
+  "categories": {
+    "Recruitment": {
+      "templateComponents": {
+        "template-1": {
+          "common": {
+            "Topbar": {
+              "phone": "+91 98765 43210",
+              "email": "hello@talentzen.in",
+              "hours": "Mon – Fri: 9:30 AM – 6:30 PM IST",
+              "ctaLabel": "Explore Open Roles",
+              "ctaHref": "/jobs"
+            },
+            "Header": {
+              "logo": "/logo/logo.png",
+              "logoText": "Talent",
+              "logoAccent": "Zen",
+              "tagline": "Simplifying Recruitment",
+              "navLinks": [
+                {
+                  "label": "Home",
+                  "href": "/"
+                },
+                {
+                  "label": "About Us",
+                  "href": "/about",
+                  "children": [
+                    {
+                      "label": "About Us",
+                      "href": "/about"
+                    },
+                    {
+                      "label": "Why Choose Us",
+                      "href": "/why-choose-us"
+                    },
+                    {
+                      "label": "Our Vision",
+                      "href": "/our-vision"
+                    },
+                    {
+                      "label": "Our Mission",
+                      "href": "/our-mission"
+                    }
+                  ]
+                },
+                {
+                  "label": "Services",
+                  "href": "/services"
+                },
+                {
+                  "label": "Case Studies",
+                  "href": "/case-studies"
+                },
+                {
+                  "label": "Jobs",
+                  "href": "/jobs"
+                },
+                {
+                  "label": "Blog",
+                  "href": "/blog"
+                },
+                {
+                  "label": "Pages",
+                  "href": "/team",
+                  "children": [
+                    {
+                      "label": "Our Team",
+                      "href": "/team"
+                    },
+                    {
+                      "label": "Our Clients",
+                      "href": "/our-clients"
+                    },
+                    {
+                      "label": "Testimonials",
+                      "href": "/testimonials"
+                    },
+                    {
+                      "label": "Pricing",
+                      "href": "/pricing"
+                    },
+                    {
+                      "label": "Careers",
+                      "href": "/careers"
+                    },
+                    {
+                      "label": "FAQ",
+                      "href": "/faq"
+                    },
+                    {
+                      "label": "Policy",
+                      "href": "/privacy-policy",
+                      "children": [
+                        {
+                          "label": "Privacy Policy",
+                          "href": "/privacy-policy"
+                        },
+                        {
+                          "label": "Terms & Conditions",
+                          "href": "/terms-conditions"
+                        },
+                        {
+                          "label": "Sitemap",
+                          "href": "/sitemap"
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "label": "Contact",
+                  "href": "/contact"
+                }
+              ],
+              "ctaButton": {
+                "label": "Hire Talent",
+                "href": "/contact"
+              }
+            },
+            "Footer": {
+              "logo": "/logo/logo-w.png",
+              "logoText": "Talent",
+              "logoAccent": "Zen",
+              "tagline": "Simplifying Recruitment",
+              "description": "A recruitment and staffing agency that connects great talent with growing teams.",
+              "topBanner": {
+                "title": "Let's Find Your Next Great Hire.",
+                "primaryCta": {
+                  "label": "Hire Talent",
+                  "href": "/contact"
+                },
+                "secondaryCta": {
+                  "label": "Explore Jobs",
+                  "href": "/jobs"
+                }
+              },
+              "columns": [
+                {
+                  "title": "Company",
+                  "links": [
+                    {
+                      "label": "About Us",
+                      "href": "/about"
+                    },
+                    {
+                      "label": "Why Choose Us",
+                      "href": "/why-choose-us"
+                    },
+                    {
+                      "label": "Our Vision",
+                      "href": "/our-vision"
+                    },
+                    {
+                      "label": "Our Mission",
+                      "href": "/our-mission"
+                    },
+                    {
+                      "label": "Our Team",
+                      "href": "/team"
+                    }
+                  ]
+                },
+                {
+                  "title": "Services",
+                  "links": [
+                    {
+                      "label": "Permanent Recruitment",
+                      "href": "/services/permanent-recruitment"
+                    },
+                    {
+                      "label": "Executive Search",
+                      "href": "/services/executive-search"
+                    },
+                    {
+                      "label": "Contract Staffing",
+                      "href": "/services/contract-staffing"
+                    },
+                    {
+                      "label": "HR Consulting",
+                      "href": "/services/hr-consulting"
+                    },
+                    {
+                      "label": "All Services",
+                      "href": "/services"
+                    }
+                  ]
+                },
+                {
+                  "title": "Explore",
+                  "links": [
+                    {
+                      "label": "Industries",
+                      "href": "/industries"
+                    },
+                    {
+                      "label": "Jobs",
+                      "href": "/jobs"
+                    },
+                    {
+                      "label": "Careers",
+                      "href": "/careers"
+                    },
+                    {
+                      "label": "Our Clients",
+                      "href": "/our-clients"
+                    },
+                    {
+                      "label": "Pricing",
+                      "href": "/pricing"
+                    }
+                  ]
+                },
+                {
+                  "title": "Resources",
+                  "links": [
+                    {
+                      "label": "Blog",
+                      "href": "/blog"
+                    },
+                    {
+                      "label": "Testimonials",
+                      "href": "/testimonials"
+                    },
+                    {
+                      "label": "FAQ",
+                      "href": "/faq"
+                    },
+                    {
+                      "label": "Contact Us",
+                      "href": "/contact"
+                    }
+                  ]
+                }
+              ],
+              "socialLinks": [
+                {
+                  "platform": "linkedin",
+                  "href": "https://linkedin.com",
+                  "label": "LinkedIn"
+                },
+                {
+                  "platform": "instagram",
+                  "href": "https://instagram.com",
+                  "label": "Instagram"
+                },
+                {
+                  "platform": "facebook",
+                  "href": "https://facebook.com",
+                  "label": "Facebook"
+                },
+                {
+                  "platform": "x",
+                  "href": "https://x.com",
+                  "label": "X"
+                }
+              ],
+              "legalLinks": [
+                {
+                  "label": "Privacy Policy",
+                  "href": "/privacy-policy"
+                },
+                {
+                  "label": "Terms & Conditions",
+                  "href": "/terms-conditions"
+                },
+                {
+                  "label": "Sitemap",
+                  "href": "/sitemap"
+                }
+              ],
+              "copyright": "Copyright © 2026. All rights reserved."
+            }
+          },
+          "pages": {
+            "home": {
+              "title": "Home",
+              "current": "Home",
+              "components": [
+                {
+                  "key": "HeroSection",
+                  "component": "Hero"
+                },
+                {
+                  "key": "AboutSection",
+                  "component": "About"
+                },
+                {
+                  "key": "ServicesSection",
+                  "component": "Services"
+                },
+                {
+                  "key": "IndustriesSection",
+                  "component": "Industries"
+                },
+                {
+                  "key": "WhyChooseSection",
+                  "component": "WhyChoose"
+                },
+                {
+                  "key": "ProcessSection",
+                  "component": "Process"
+                },
+                {
+                  "key": "CareersSection",
+                  "component": "Careers"
+                },
+                {
+                  "key": "BlogSection",
+                  "component": "Blog"
+                }
+              ]
+            },
+            "about": {
+              "title": "About TalentZen",
+              "subtitle": "A people-first recruitment and staffing partner helping businesses hire the right talent.",
+              "current": "About Us",
+              "components": [
+                {
+                  "key": "PageHeaderSection",
+                  "component": "PageHeader"
+                },
+                {
+                  "key": "AboutSection",
+                  "component": "About"
+                },
+                {
+                  "key": "WhyChooseSection",
+                  "component": "WhyChoose"
+                },
+                {
+                  "key": "ProcessSection",
+                  "component": "Process"
+                },
+                {
+                  "key": "CtaBannerSection",
+                  "component": "CtaBanner"
+                }
+              ]
+            },
+            "whyChoose": {
+              "title": "Why Choose Us",
+              "subtitle": "Discover what makes TalentZen the trusted recruitment partner for growing teams.",
+              "current": "Why Choose Us",
+              "components": [
+                {
+                  "key": "PageHeaderSection",
+                  "component": "PageHeader"
+                },
+                {
+                  "key": "WhyChooseSection",
+                  "component": "WhyChoose"
+                },
+                {
+                  "key": "ProcessSection",
+                  "component": "Process"
+                }
+              ]
+            },
+            "vision": {
+              "title": "Our Vision",
+              "subtitle": "Shaping the future of people-first recruitment and meaningful career growth.",
+              "current": "Our Vision",
+              "components": [
+                {
+                  "key": "PageHeaderSection",
+                  "component": "PageHeader"
+                },
+                {
+                  "key": "VisionSection",
+                  "component": "Vision"
+                },
+                {
+                  "key": "ProcessSection",
+                  "component": "Process"
+                }
+              ]
+            },
+            "mission": {
+              "title": "Our Mission",
+              "subtitle": "Delivering tailored, transparent, and high-impact recruitment solutions.",
+              "current": "Our Mission",
+              "components": [
+                {
+                  "key": "PageHeaderSection",
+                  "component": "PageHeader"
+                },
+                {
+                  "key": "MissionSection",
+                  "component": "Mission"
+                },
+                {
+                  "key": "ProcessSection",
+                  "component": "Process"
+                }
+              ]
+            },
+            "services": {
+              "title": "Our Services",
+              "subtitle": "End-to-end recruitment, executive search, contract staffing, and HR advisory tailored to your business.",
+              "current": "Services",
+              "components": [
+                {
+                  "key": "PageHeaderSection",
+                  "component": "PageHeader"
+                },
+                {
+                  "key": "ServicesSection",
+                  "component": "Services"
+                },
+                {
+                  "key": "ProcessSection",
+                  "component": "Process"
+                },
+                {
+                  "key": "CtaBannerSection",
+                  "component": "CtaBanner"
+                }
+              ]
+            },
+            "jobs": {
+              "title": "Jobs",
+              "subtitle": "Explore current opportunities with leading employers and take the next step in your career.",
+              "current": "Jobs",
+              "components": [
+                {
+                  "key": "PageHeaderSection",
+                  "component": "PageHeader"
+                },
+                {
+                  "key": "JobsSection",
+                  "component": "Jobs"
+                },
+                {
+                  "key": "ProcessSection",
+                  "component": "Process"
+                },
+                {
+                  "key": "CtaBannerSection",
+                  "component": "CtaBanner"
+                }
+              ]
+            },
+            "contact": {
+              "title": "Partner With TalentZen",
+              "subtitle": "Whether you are scaling a team or exploring your next career move, our recruitment specialists are ready to help.",
+              "current": "Contact",
+              "components": [
+                {
+                  "key": "PageHeaderSection",
+                  "component": "PageHeader"
+                },
+                {
+                  "key": "ContactSection",
+                  "component": "Contact"
+                },
+                {
+                  "key": "CtaBannerSection",
+                  "component": "CtaBanner"
+                }
+              ]
+            },
+            "team": {
+              "title": "Our Team",
+              "subtitle": "Meet the recruitment specialists and HR advisors behind TalentZen.",
+              "current": "Our Team",
+              "components": [
+                {
+                  "key": "PageHeaderSection",
+                  "component": "PageHeader"
+                },
+                {
+                  "key": "TeamSection",
+                  "component": "Team"
+                }
+              ]
+            },
+            "clients": {
+              "title": "Our Clients",
+              "subtitle": "Trusted by leading startups and global enterprises.",
+              "current": "Our Clients",
+              "components": [
+                {
+                  "key": "PageHeaderSection",
+                  "component": "PageHeader"
+                },
+                {
+                  "key": "ClientsSection",
+                  "component": "Clients"
+                },
+                {
+                  "key": "StatisticsSection",
+                  "component": "Statistics"
+                }
+              ]
+            },
+            "faq": {
+              "title": "Frequently Asked Questions",
+              "subtitle": "Find answers to common questions about our recruitment services and hiring process.",
+              "current": "FAQ",
+              "components": [
+                {
+                  "key": "PageHeaderSection",
+                  "component": "PageHeader"
+                },
+                {
+                  "key": "FaqSection",
+                  "component": "Faq"
+                }
+              ]
+            },
+            "testimonials": {
+              "title": "Client Testimonials",
+              "subtitle": "Hear from employers and professionals who found the right fit with TalentZen.",
+              "current": "Testimonials",
+              "components": [
+                {
+                  "key": "PageHeaderSection",
+                  "component": "PageHeader"
+                },
+                {
+                  "key": "TestimonialsSection",
+                  "component": "Testimonials"
+                }
+              ]
+            },
+            "pricing": {
+              "title": "Pricing Plans",
+              "subtitle": "Choose the recruitment support that fits your business.",
+              "current": "Pricing",
+              "components": [
+                {
+                  "key": "PageHeaderSection",
+                  "component": "PageHeader"
+                },
+                {
+                  "key": "PricingSection",
+                  "component": "Pricing"
+                }
+              ]
+            },
+            "privacyPolicy": {
+              "title": "Privacy Policy",
+              "subtitle": "How TalentZen collects, uses, and safeguards your personal information.",
+              "current": "Privacy Policy",
+              "components": [
+                {
+                  "key": "PageHeaderSection",
+                  "component": "PageHeader"
+                },
+                {
+                  "key": "PolicySection",
+                  "component": "PolicyView"
+                }
+              ]
+            },
+            "termsConditions": {
+              "title": "Terms & Conditions",
+              "subtitle": "Terms governing the use of TalentZen's website and recruitment services.",
+              "current": "Terms & Conditions",
+              "components": [
+                {
+                  "key": "PageHeaderSection",
+                  "component": "PageHeader"
+                },
+                {
+                  "key": "TermsSection",
+                  "component": "PolicyView"
+                }
+              ]
+            },
+            "careers": {
+              "title": "Careers at TalentZen",
+              "subtitle": "Build your career and make a difference with our collaborative team.",
+              "current": "Careers",
+              "components": [
+                {
+                  "key": "PageHeaderSection",
+                  "component": "PageHeader"
+                },
+                {
+                  "key": "CareersSection",
+                  "component": "Careers"
+                }
+              ]
+            },
+            "caseStudies": {
+              "title": "Case Studies",
+              "subtitle": "Real hiring outcomes and workforce transformations delivered for our clients.",
+              "current": "Case Studies",
+              "components": [
+                {
+                  "key": "PageHeaderSection",
+                  "component": "PageHeader"
+                },
+                {
+                  "key": "CaseStudiesSection",
+                  "component": "CaseStudies"
+                }
+              ]
+            },
+            "blog": {
+              "title": "Insights & Hiring Guides",
+              "subtitle": "Practical perspectives on talent acquisition, leadership hiring, and building resilient teams.",
+              "current": "Blog",
+              "components": [
+                {
+                  "key": "PageHeaderSection",
+                  "component": "PageHeader"
+                },
+                {
+                  "key": "BlogSection",
+                  "component": "Blog"
+                },
+                {
+                  "key": "CtaBannerSection",
+                  "component": "CtaBanner"
+                }
+              ]
+            },
+            "sitemap": {
+              "title": "Sitemap",
+              "subtitle": "Browse all pages, services, jobs, case studies, and articles on TalentZen.",
+              "current": "Sitemap",
+              "components": [
+                {
+                  "key": "sitemap",
+                  "component": "Sitemap"
+                }
+              ]
+            }
+          },
+          "sections": {
+            "caseStudies": {
+              "eyebrow": "CASE STUDIES",
+              "title": "Successful Hiring Starts Here",
+              "subtitle": "Real hiring challenges. Proven recruitment solutions. See how TalentZen helps companies build the teams they need to grow.",
+              "items": [
+                {
+                  "slug": "scaling-engineering-team-for-fintech",
+                  "client": "FinScale Technologies",
+                  "industry": "IT & Technology",
+                  "title": "Building a High-Performing Tech Team",
+                  "metric": "42%",
+                  "metricLabel": "Faster Time-to-Hire",
+                  "summary": "Built a full-stack and cloud engineering pod from scratch using calibrated technical scorecards and proactive talent mapping.",
+                  "image": "/images/industry-it.webp",
+                  "challenge": "Quickly hire specialized tech talent to accelerate product development without compromising engineering quality.",
+                  "solution": "A targeted, high-touch recruitment process with calibrated technical scorecards that delivered qualified, culture-fit candidates.",
+                  "results": [
+                    "25 engineers hired across React, Node.js, and AWS in 6 weeks",
+                    "42% reduction in average time-to-hire",
+                    "94% offer-acceptance rate"
+                  ],
+                  "timeline": "6 Weeks",
+                  "rolesPlaced": "25 Engineers"
+                },
+                {
+                  "slug": "executive-search-for-healthcare-group",
+                  "client": "MedCare Hospitals",
+                  "industry": "Healthcare",
+                  "title": "Finding Tomorrow's Healthcare Leaders",
+                  "metric": "96%",
+                  "metricLabel": "1-Year Retention",
+                  "summary": "Placed a Chief Medical Officer and 3 clinical operations heads through discreet headhunting and cultural-fit assessments.",
+                  "image": "/images/industry-healthcare.webp",
+                  "challenge": "Fill critical clinical leadership roles with the right blend of medical expertise and operational leadership.",
+                  "solution": "A discreet, research-led executive search that identified, assessed, and secured high-impact healthcare leaders.",
+                  "results": [
+                    "Placed Chief Medical Officer and 3 Clinical Operations Heads",
+                    "96% 1-year leadership retention rate",
+                    "Confidential market mapping across 40+ hospital networks"
+                  ],
+                  "timeline": "5 Weeks",
+                  "rolesPlaced": "4 Leaders"
+                },
+                {
+                  "slug": "rpo-for-retail-ecommerce-brand",
+                  "client": "UrbanCart Retail",
+                  "industry": "Retail & E-commerce",
+                  "title": "Scaling a Retail Workforce",
+                  "metric": "60+",
+                  "metricLabel": "Roles Closed in Q3",
+                  "summary": "Embedded dedicated TalentZen recruiters to manage high-volume merchandising, supply chain, and digital marketing hiring.",
+                  "image": "/images/industry-retail.webp",
+                  "challenge": "Rapidly expand store and omnichannel operations teams to support new location openings.",
+                  "solution": "A streamlined RPO volume-hiring approach that attracted, screened, and onboarded retail talent efficiently.",
+                  "results": [
+                    "60+ roles closed across merchandising, supply chain, and store ops",
+                    "Embedded 3 dedicated TalentZen recruiters on-site",
+                    "35% lower cost-per-hire compared to prior agencies"
+                  ],
+                  "timeline": "12 Weeks",
+                  "rolesPlaced": "60+ Hires"
+                }
+              ]
+            },
+            "careersPage": {
+              "eyebrow": "CAREERS AT TALENTZEN",
+              "heroTitle": "Build Your Career. Make a Difference.",
+              "heroSubtitle": "We're passionate about connecting people with opportunity — and we're always looking for talented, purpose-driven people to grow alongside our collaborative team.",
+              "heroCtaLabel": "Explore Open Positions",
+              "heroImage": "/images/about.webp",
+              "heroImageAlt": "Life at TalentZen",
+              "lifeTitle": "Life at TalentZen",
+              "lifeSubtitle": "A people-first, growth-minded workplace where you can do meaningful work, develop your skills, and be part of a supportive team that values collaboration, flexibility, and continuous learning.",
+              "cultureCards": [
+                {
+                  "title": "Career Growth",
+                  "description": "Take on new challenges, build your expertise, and grow your career with us.",
+                  "icon": "trending"
+                },
+                {
+                  "title": "Flexible Work",
+                  "description": "Work in a way that fits your life, with a flexible and trusting culture.",
+                  "icon": "laptop"
+                },
+                {
+                  "title": "Supportive Culture",
+                  "description": "Collaborative, inclusive, and people-focused — we succeed together.",
+                  "icon": "users"
+                },
+                {
+                  "title": "Learning & Development",
+                  "description": "Access training, resources, and real opportunities to keep growing.",
+                  "icon": "book"
+                }
+              ],
+              "openingsTitle": "Current Openings",
+              "openingsSubtitle": "Explore roles on our internal TalentZen team and find your next opportunity with us.",
+              "openings": [
+                {
+                  "title": "Talent Acquisition Specialist",
+                  "location": "Bengaluru (Hybrid)",
+                  "type": "Full-Time",
+                  "description": "Lead end-to-end recruitment for key roles, partner with hiring managers, and deliver a great candidate experience."
+                },
+                {
+                  "title": "HR Consultant",
+                  "location": "Mumbai (Hybrid)",
+                  "type": "Full-Time",
+                  "description": "Provide HR advisory and talent solutions to our clients, from workforce planning to recruitment and talent management."
+                },
+                {
+                  "title": "Recruitment Coordinator",
+                  "location": "Remote",
+                  "type": "Part-Time",
+                  "description": "Support recruitment operations, coordinate interviews, and ensure a smooth, positive experience for candidates and clients."
+                }
+              ],
+              "bottomCtaTitle": "Don't see the right role?",
+              "bottomCtaSubtitle": "We're always excited to meet talented people. Send us your resume, and we'll reach out if there's a future opportunity that's a good fit.",
+              "bottomCtaLabel": "Send Your Resume"
+            },
+            "termsConditions": {
+              "eyebrow": "TERMS & CONDITIONS",
+              "title": "Terms of",
+              "titleHighlight": "Service",
+              "intro": "Welcome to TalentZen. By accessing or using our website and recruitment services, you agree to be bound by the following Terms & Conditions. Please read them carefully.",
+              "items": [
+                {
+                  "title": "1. Acceptance of Terms",
+                  "body": "By using our website, submitting an application, or engaging our recruitment services, you confirm that you accept these Terms & Conditions and agree to comply with them."
+                },
+                {
+                  "title": "2. Recruitment & Staffing Services",
+                  "body": "TalentZen acts as a recruitment and HR advisory partner connecting employers with candidates. Final hiring decisions and employment terms remain between the employer and candidate."
+                },
+                {
+                  "title": "3. User Responsibilities",
+                  "body": "You agree to provide accurate, complete, and truthful information in all job applications, resumes, and client enquiries submitted through our platform."
+                },
+                {
+                  "title": "4. Intellectual Property",
+                  "body": "All content, branding, logos, and materials on this website are the intellectual property of TalentZen and may not be reproduced without prior written consent."
+                },
+                {
+                  "title": "5. Confidentiality",
+                  "body": "Both clients and candidates agree to treat shared interview details, compensation data, and proprietary business information with strict confidentiality."
+                },
+                {
+                  "title": "6. Limitation of Liability",
+                  "body": "TalentZen shall not be liable for any indirect, incidental, or consequential damages arising from the use of our website or recruitment services."
+                },
+                {
+                  "title": "7. Changes to Terms",
+                  "body": "We may update these Terms & Conditions from time to time. Continued use of our website constitutes acceptance of the revised terms."
+                }
+              ],
+              "ctaEyebrow": "HAVE ANY QUESTIONS?",
+              "ctaTitle": "We're Here",
+              "ctaTitleHighlight": "to Help",
+              "ctaSubtitle": "If you have any questions about our Terms & Conditions, feel free to contact our team.",
+              "ctaLabel": "Contact Us",
+              "ctaHref": "/contact"
+            },
+            "privacyPolicy": {
+              "eyebrow": "PRIVACY POLICY",
+              "title": "How We Protect",
+              "titleHighlight": "Your Information",
+              "intro": "At TalentZen, we respect your privacy and are committed to protecting your personal information. This Privacy Policy explains how we collect, use, disclose, and safeguard your data when you visit our website or use our services.",
+              "items": [
+                {
+                  "title": "1. Information We Collect",
+                  "body": "We may collect personal information such as your name, email address, phone number, resume, and other relevant details when you register, apply for jobs, or contact us."
+                },
+                {
+                  "title": "2. How We Use Your Information",
+                  "body": "We use your information to provide and improve our services, match job opportunities, communicate with you, and enhance your overall experience."
+                },
+                {
+                  "title": "3. Information Sharing",
+                  "body": "We do not sell or rent your personal information. We may share your data with trusted employers or partners only with your consent and for recruitment purposes."
+                },
+                {
+                  "title": "4. Data Security",
+                  "body": "We implement industry-standard security measures to protect your information from unauthorized access, disclosure, or misuse."
+                },
+                {
+                  "title": "5. Cookies",
+                  "body": "Our website uses cookies to enhance your browsing experience and analyze site traffic. You can choose to disable cookies through your browser settings."
+                },
+                {
+                  "title": "6. Your Rights",
+                  "body": "You have the right to access, update, or delete your personal information. If you have any questions or requests, please contact us."
+                },
+                {
+                  "title": "7. Policy Updates",
+                  "body": "We may update this Privacy Policy from time to time. Any changes will be posted on this page with an updated effective date."
+                }
+              ],
+              "ctaEyebrow": "HAVE ANY QUESTIONS?",
+              "ctaTitle": "We're Here",
+              "ctaTitleHighlight": "to Help",
+              "ctaSubtitle": "If you have any questions about our Privacy Policy, feel free to contact our team.",
+              "ctaLabel": "Contact Us",
+              "ctaHref": "/contact"
+            },
+            "pricing": {
+              "title": "Flexible Plans. Exceptional Talent.",
+              "subtitle": "Choose the recruitment support that fits your business.",
+              "monthlyLabel": "Monthly",
+              "annualLabel": "Annual",
+              "footnote": "Need a custom recruitment package tailored to your team size?",
+              "contactLabel": "Contact Sales",
+              "contactHref": "/contact",
+              "plans": [
+                {
+                  "name": "Essential",
+                  "description": "For growing teams that need core recruitment support.",
+                  "monthlyPrice": "₹9,999",
+                  "annualPrice": "₹7,999",
+                  "period": "/month",
+                  "icon": "search",
+                  "features": [
+                    "Candidate sourcing",
+                    "Resume screening",
+                    "Interview coordination"
+                  ],
+                  "ctaLabel": "Choose Plan"
+                },
+                {
+                  "name": "Growth",
+                  "description": "For scaling businesses that need ongoing hiring support.",
+                  "monthlyPrice": "₹24,999",
+                  "annualPrice": "₹19,999",
+                  "period": "/month",
+                  "featured": true,
+                  "icon": "users",
+                  "features": [
+                    "Everything in Essential",
+                    "Dedicated recruiter",
+                    "Priority support",
+                    "Ongoing HR advisory"
+                  ],
+                  "ctaLabel": "Choose Plan"
+                },
+                {
+                  "name": "Enterprise",
+                  "description": "For established organizations with complex hiring needs.",
+                  "monthlyPrice": "₹49,999",
+                  "annualPrice": "₹39,999",
+                  "period": "/month",
+                  "icon": "building",
+                  "features": [
+                    "Everything in Growth",
+                    "Executive search",
+                    "Custom workforce strategy",
+                    "Dedicated account manager"
+                  ],
+                  "ctaLabel": "Choose Plan"
+                }
+              ]
+            },
+            "testimonials": {
+              "eyebrow": "TESTIMONIALS",
+              "title": "Trusted by People. Chosen by Businesses.",
+              "subtitle": "Hear from employers and professionals who found the right fit with TalentZen.",
+              "items": [
+                {
+                  "quote": "TalentZen understood our hiring needs from day one. Their team made the entire recruitment process smooth, efficient, and genuinely personal.",
+                  "name": "Sarah Mitchell",
+                  "role": "HR Director",
+                  "image": "/images/why-choose.webp",
+                  "rating": 5
+                },
+                {
+                  "quote": "They helped me find a role that truly matched my skills and career goals. The support throughout the process made all the difference.",
+                  "name": "James Carter",
+                  "role": "Product Designer",
+                  "image": "/images/industry-it.webp",
+                  "rating": 5
+                },
+                {
+                  "quote": "Partnering with TalentZen cut our time-to-hire in half while raising the quality of every shortlisted candidate.",
+                  "name": "Priya Nair",
+                  "role": "VP of Engineering",
+                  "image": "/images/industry-healthcare.webp",
+                  "rating": 5
+                },
+                {
+                  "quote": "Their executive search team is discreet, thorough, and deeply connected. We hired two senior leaders within six weeks.",
+                  "name": "Arjun Mehta",
+                  "role": "Chief Operating Officer",
+                  "image": "/images/industry-finance.webp",
+                  "rating": 5
+                }
+              ]
+            },
+            "faq": {
+              "eyebrow": "FREQUENTLY ASKED QUESTIONS",
+              "title": "Got Questions? We Have Answers.",
+              "subtitle": "Everything you need to know about partnering with TalentZen for hiring or career opportunities.",
+              "items": [
+                {
+                  "question": "How quickly can TalentZen share shortlisted candidates?",
+                  "answer": "For most permanent and contract roles, we deliver a curated shortlist of pre-vetted candidates within 5 to 7 business days."
+                },
+                {
+                  "question": "Which industries does TalentZen specialize in?",
+                  "answer": "We specialize in IT & Technology, Healthcare, Finance, and Retail & E-commerce, while also supporting corporate HR, marketing, and leadership roles."
+                },
+                {
+                  "question": "Do you offer both permanent recruitment and contract staffing?",
+                  "answer": "Yes. We provide permanent recruitment, executive search, contract staffing, Recruitment Process Outsourcing (RPO), and HR consulting."
+                },
+                {
+                  "question": "How do you screen candidates before shortlisting?",
+                  "answer": "Every candidate undergoes structured competency interviews, technical/domain evaluation, cultural-fit assessment, and reference verification."
+                },
+                {
+                  "question": "Is there any fee for job seekers applying through TalentZen?",
+                  "answer": "No, our recruitment services are completely free for candidates. We never charge job seekers for applying or interviewing."
+                }
+              ]
+            },
+            "clients": {
+              "eyebrow": "OUR CLIENTS",
+              "title": "Building Success",
+              "titleHighlight": "Together",
+              "subtitle": "From startups to global enterprises, our clients trust us to deliver exceptional talent and workforce solutions.",
+              "items": [
+                {
+                  "name": "Courtyard",
+                  "color": "#0055a5",
+                  "logo": "/cleint/courtyard-logo.webp"
+                },
+                {
+                  "name": "Dzine",
+                  "color": "#007cc3",
+                  "logo": "/cleint/dzine-logo.webp"
+                },
+                {
+                  "name": "Hyatt",
+                  "color": "#1e293b",
+                  "logo": "/cleint/hyatt-logo.webp"
+                },
+                {
+                  "name": "ITC",
+                  "color": "#0066b2",
+                  "logo": "/cleint/itc-logo.webp"
+                },
+                {
+                  "name": "JBL",
+                  "color": "#e31837",
+                  "logo": "/cleint/jbl-logo.webp"
+                },
+                {
+                  "name": "The Leela",
+                  "color": "#0f172a",
+                  "logo": "/cleint/leela-logo.webp"
+                },
+                {
+                  "name": "Novotel",
+                  "color": "#1f70c1",
+                  "logo": "/cleint/novotel-logo.webp"
+                },
+                {
+                  "name": "Prestige",
+                  "color": "#0070ad",
+                  "logo": "/cleint/prestige-logo.webp"
+                },
+                {
+                  "name": "Showcraft",
+                  "color": "#0033a0",
+                  "logo": "/cleint/showcraft-logo.webp"
+                },
+                {
+                  "name": "Shreeji",
+                  "color": "#0ea5e9",
+                  "logo": "/cleint/shreeji-logo.webp"
+                },
+                {
+                  "name": "Taj",
+                  "color": "#1e3a8a",
+                  "logo": "/cleint/taj-logo.webp"
+                },
+                {
+                  "name": "Wizcraft",
+                  "color": "#e40000",
+                  "logo": "/cleint/wizcraft-logo.webp"
+                }
+              ]
+            },
+            "statistics": {
+              "items": [
+                {
+                  "value": 500,
+                  "suffix": "+",
+                  "label": "Happy Clients",
+                  "icon": "users"
+                },
+                {
+                  "value": 25,
+                  "suffix": "+",
+                  "label": "Industries Served",
+                  "icon": "building"
+                },
+                {
+                  "value": 95,
+                  "suffix": "%",
+                  "label": "Client Retention",
+                  "icon": "handshake"
+                },
+                {
+                  "value": 1200,
+                  "suffix": "+",
+                  "label": "Successful Placements",
+                  "icon": "award"
+                }
+              ]
+            },
+            "team": {
+              "eyebrow": "MEET OUR TEAM",
+              "title": "The People Behind TalentZen",
+              "subtitle": "Experienced recruiters, talent strategists, and industry specialists committed to your hiring success.",
+              "members": [
+                {
+                  "slug": "ananya-verma",
+                  "name": "Ananya Verma",
+                  "role": "Founder & Managing Partner",
+                  "image": "/images/why-choose.webp",
+                  "bio": "12+ years leading executive search and boutique HR advisory across India.",
+                  "fullBio": [
+                    "Leads TalentZen's vision and growth, with a focus on people, performance and lasting client partnerships. Ananya brings deep expertise in recruitment and talent strategy, helping organizations find, attract and retain exceptional people.",
+                    "Passionate about building high-performing teams, she works closely with clients to understand their goals, design effective hiring strategies and create great experiences for both organizations and candidates."
+                  ],
+                  "expertise": [
+                    {
+                      "title": "Strategic Recruitment",
+                      "description": "Designs effective hiring strategies to attract top talent."
+                    },
+                    {
+                      "title": "People Leadership",
+                      "description": "Builds and develops high-performing teams."
+                    },
+                    {
+                      "title": "Workforce Planning",
+                      "description": "Aligns talent strategy with long-term business goals."
+                    },
+                    {
+                      "title": "Client Partnerships",
+                      "description": "Creates trusted, long-term relationships that deliver results."
+                    }
+                  ],
+                  "skills": [
+                    {
+                      "name": "Talent Strategy",
+                      "level": 92
+                    },
+                    {
+                      "name": "Leadership",
+                      "level": 88
+                    },
+                    {
+                      "name": "HR Consulting",
+                      "level": 84
+                    },
+                    {
+                      "name": "Client Relations",
+                      "level": 94
+                    }
+                  ],
+                  "journey": [
+                    {
+                      "title": "Recruitment Consultant",
+                      "description": "Built a strong foundation in talent acquisition and client delivery."
+                    },
+                    {
+                      "title": "Head of Recruitment",
+                      "description": "Led recruitment operations, scaled high-performing teams and client partnerships."
+                    },
+                    {
+                      "title": "Founder & Managing Partner",
+                      "description": "Now leads TalentZen's vision, growth and people strategy."
+                    }
+                  ],
+                  "approach": "People are at the heart of every successful organization. My approach is to bring clarity, partnership and a long-term mindset to every hiring challenge."
+                },
+                {
+                  "slug": "rohan-kulkarni",
+                  "name": "Rohan Kulkarni",
+                  "role": "Head of Tech Recruitment",
+                  "image": "/images/industry-it.webp",
+                  "bio": "Specializes in scaling engineering, product, and data science teams.",
+                  "approach": "Great engineering teams are built on curiosity, ownership, and strong technical alignment."
+                },
+                {
+                  "slug": "meera-nair",
+                  "name": "Meera Nair",
+                  "role": "Principal HR Consultant",
+                  "image": "/images/industry-healthcare.webp",
+                  "bio": "Advises fast-growing companies on workforce strategy and retention.",
+                  "approach": "Thoughtful people policies and transparent communication turn good hires into long-term leaders."
+                },
+                {
+                  "slug": "vikram-sethi",
+                  "name": "Vikram Sethi",
+                  "role": "Director of Client Partnerships",
+                  "image": "/images/industry-finance.webp",
+                  "bio": "Builds long-term hiring partnerships across finance and enterprise accounts.",
+                  "approach": "Every client partnership starts with listening deeply to business goals before sourcing a single profile."
+                }
+              ]
+            },
+            "mission": {
+              "eyebrow": "OUR MISSION",
+              "title": "Connecting Great People With Purposeful Work",
+              "description": "Our mission is to simplify hiring for ambitious organizations by combining deep domain expertise, structured talent evaluation, and responsive communication—ensuring every placement creates lasting value.",
+              "image": "/images/hero.webp",
+              "imageAlt": "TalentZen mission",
+              "goals": [
+                {
+                  "title": "Precision Matching",
+                  "description": "Calibrated shortlists aligned with both technical requirements and team culture.",
+                  "icon": "target"
+                },
+                {
+                  "title": "Speed & Agility",
+                  "description": "Streamlined hiring workflows that deliver vetted candidates in days, not months.",
+                  "icon": "zap"
+                },
+                {
+                  "title": "Candidate Advocacy",
+                  "description": "Transparent feedback and guidance for every professional in our network.",
+                  "icon": "users"
+                }
+              ]
+            },
+            "hero": {
+              "title": "Connecting Exceptional Talent With Great Opportunities",
+              "subtitle": "A trusted recruitment and staffing partner helping businesses hire the right talent and enabling professionals to build meaningful careers.",
+              "primaryCta": {
+                "label": "Find Talent",
+                "href": "/contact"
+              },
+              "secondaryCta": {
+                "label": "Find a Job",
+                "href": "/jobs"
+              },
+              "image": "/images/hero.webp",
+              "imageAlt": "TalentZen recruitment team interviewing a candidate",
+              "bottomDividerText": "Recruitment solutions for every business"
+            },
+            "about": {
+              "eyebrow": "ABOUT US",
+              "title": "A People-First Recruitment Partner",
+              "description": "TalentZen is a boutique HR recruitment and staffing agency that connects businesses with high-quality talent and helps professionals find the right opportunities. We combine industry insight, a people-first approach, and a rigorous recruitment process to deliver the right fit — for today and for the long term.",
+              "image": "/images/about.webp",
+              "imageAlt": "TalentZen team collaborating",
+              "highlights": [
+                {
+                  "title": "Tailored Hiring",
+                  "description": "Every search is customized to your company culture, technical bar, and growth stage."
+                },
+                {
+                  "title": "Long-Term Fit",
+                  "description": "We prioritize retention and career alignment over quick, transactional placements."
+                }
+              ]
+            },
+            "vision": {
+              "eyebrow": "OUR VISION",
+              "title": "Building Workplaces Where Talent Thrives",
+              "description": "Our vision is to redefine recruitment by putting human potential, transparency, and long-term alignment at the center of every hire—empowering businesses to scale with confidence and professionals to build fulfilling careers.",
+              "image": "/images/about.webp",
+              "imageAlt": "TalentZen team vision",
+              "pillars": [
+                {
+                  "title": "Human-First Hiring",
+                  "description": "Every candidate and client is treated with empathy, clarity, and respect.",
+                  "icon": "heart"
+                },
+                {
+                  "title": "Future-Ready Teams",
+                  "description": "Connecting forward-thinking companies with adaptable, high-impact talent.",
+                  "icon": "sparkles"
+                },
+                {
+                  "title": "Trusted Partnerships",
+                  "description": "Long-term relationships built on integrity, speed, and measurable results.",
+                  "icon": "shield"
+                }
+              ]
+            },
+            "services": {
+              "eyebrow": "OUR SERVICES",
+              "title": "Smarter Hiring. Stronger Teams.",
+              "subtitle": "End-to-end recruitment and HR advisory services that help you attract, hire, and grow the right talent.",
+              "viewAllLabel": "View All Services",
+              "viewAllHref": "/services",
+              "items": [
+                {
+                  "slug": "permanent-recruitment",
+                  "title": "Permanent Recruitment",
+                  "description": "Find and hire long-term talent that fits your culture and business goals.",
+                  "icon": "users",
+                  "image": "/images/hero.webp",
+                  "details": "Our Permanent Recruitment service helps you find and hire high-caliber talent for long-term roles across engineering, product, operations, finance, and corporate functions. We combine deep market expertise, a curated talent network, and a structured competency-and-culture selection process to deliver candidates who drive lasting business impact."
+                },
+                {
+                  "slug": "executive-search",
+                  "title": "Executive Search",
+                  "description": "Identify and attract high-caliber leaders for critical roles.",
+                  "icon": "briefcase",
+                  "image": "/images/industry-finance.webp",
+                  "details": "Our Executive Search practice specializes in discreet, research-led headhunting for CXOs, VPs, Directors, and functional heads. We conduct comprehensive market mapping, confidential outreach to passive industry leaders, and multi-stage leadership assessments to ensure you land transformative executives."
+                },
+                {
+                  "slug": "contract-staffing",
+                  "title": "Contract Staffing",
+                  "description": "Quickly onboard skilled professionals for short- or long-term needs.",
+                  "icon": "layers",
+                  "image": "/images/about.webp",
+                  "details": "Our Contract Staffing solution gives you agile access to pre-vetted specialists for project surges, seasonal demand, and specialized technical initiatives. We handle end-to-end onboarding, compliance, payroll, and contract management so your teams can scale without administrative overhead."
+                },
+                {
+                  "slug": "rpo",
+                  "title": "Recruitment Process Outsourcing",
+                  "description": "A flexible, end-to-end recruitment solution that scales with your hiring needs.",
+                  "icon": "settings",
+                  "image": "/images/industry-it.webp",
+                  "details": "Our Recruitment Process Outsourcing (RPO) model embeds dedicated TalentZen recruiters directly into your organization as an extension of your HR team. From employer branding and sourcing to ATS management and offer closure, we build predictable, scalable hiring pipelines."
+                },
+                {
+                  "slug": "hr-consulting",
+                  "title": "HR Consulting",
+                  "description": "Practical HR advisory on talent, hiring, and workforce strategy.",
+                  "icon": "headphones",
+                  "image": "/images/about.webp",
+                  "details": "Our HR Consulting practice partners with founders and People leaders on compensation benchmarking, structured interview frameworks, organizational design, and retention strategy—helping you build a high-performing, people-first workplace."
+                },
+                {
+                  "slug": "talent-acquisition",
+                  "title": "Talent Assessment",
+                  "description": "Evaluate skills, potential, and fit to make smarter hiring decisions.",
+                  "icon": "search",
+                  "image": "/images/industry-retail.webp",
+                  "details": "Our Talent Assessment service combines role-specific technical evaluations, behavioral interviewing, and leadership potential benchmarking to eliminate hiring guesswork, reduce mis-hires, and improve long-term retention."
+                }
+              ]
+            },
+            "industries": {
+              "eyebrow": "INDUSTRIES WE SERVE",
+              "title": "Hiring Expertise Across Key Industries",
+              "items": [
+                {
+                  "slug": "it-technology",
+                  "title": "IT & Technology",
+                  "image": "/images/industry-it.webp",
+                  "imageAlt": "IT & Technology recruitment",
+                  "description": "Software engineering, cloud, data science, product management, and cybersecurity talent."
+                },
+                {
+                  "slug": "healthcare",
+                  "title": "Healthcare",
+                  "image": "/images/industry-healthcare.webp",
+                  "imageAlt": "Healthcare recruitment",
+                  "description": "Clinical operations, hospital administration, biotech, and allied health professionals."
+                },
+                {
+                  "slug": "finance",
+                  "title": "Finance",
+                  "image": "/images/industry-finance.webp",
+                  "imageAlt": "Finance recruitment",
+                  "description": "Corporate finance, FP&A, risk, compliance, and investment banking specialists."
+                },
+                {
+                  "slug": "retail-ecommerce",
+                  "title": "Retail & E-commerce",
+                  "image": "/images/industry-retail.webp",
+                  "imageAlt": "Retail & E-commerce recruitment",
+                  "description": "Merchandising, supply chain, digital marketing, and omnichannel retail leaders."
+                }
+              ]
+            },
+            "whyChoose": {
+              "eyebrow": "WHY CHOOSE US",
+              "title": "The Right Talent. The Right Impact.",
+              "subtitle": "We connect ambitious businesses with exceptional people through a smarter, more human approach to recruitment.",
+              "badgeText": "People First. Always.",
+              "ctaLabel": "Discover Our Approach",
+              "ctaHref": "/about",
+              "image": "/images/why-choose.webp",
+              "imageAlt": "TalentZen leadership",
+              "features": [
+                {
+                  "title": "Expert Recruiters",
+                  "description": "Industry-focused hiring specialists.",
+                  "icon": "users"
+                },
+                {
+                  "title": "Faster Hiring",
+                  "description": "Streamlined, efficient recruitment.",
+                  "icon": "zap"
+                },
+                {
+                  "title": "Quality Talent",
+                  "description": "Carefully assessed candidates.",
+                  "icon": "check"
+                },
+                {
+                  "title": "Tailored Solutions",
+                  "description": "Hiring strategies built around you.",
+                  "icon": "sliders"
+                }
+              ]
+            },
+            "process": {
+              "eyebrow": "OUR RECRUITMENT PROCESS",
+              "title": "A Simple, Effective Hiring Journey",
+              "steps": [
+                {
+                  "title": "Understand",
+                  "description": "Get to know your hiring needs, role, and culture.",
+                  "icon": "clipboard"
+                },
+                {
+                  "title": "Source",
+                  "description": "Identify and engage relevant, high-quality talent.",
+                  "icon": "search"
+                },
+                {
+                  "title": "Assess",
+                  "description": "Evaluate skills, experience, and overall fit.",
+                  "icon": "users"
+                },
+                {
+                  "title": "Hire",
+                  "description": "Onboard the right talent with confidence.",
+                  "icon": "handshake"
+                }
+              ]
+            },
+            "careers": {
+              "eyebrow": "CAREER OPPORTUNITIES",
+              "title": "Find Your Next Opportunity",
+              "subtitle": "Explore open roles that match your skills and ambitions.",
+              "viewAllLabel": "View All Jobs",
+              "viewAllHref": "/jobs",
+              "jobs": [
+                {
+                  "id": "senior-ui-ux-designer",
+                  "company": "Studio North",
+                  "initials": "SN",
+                  "title": "Senior UI/UX Designer",
+                  "category": "Design",
+                  "description": "Lead product design systems and craft intuitive user experiences.",
+                  "location": "Bengaluru",
+                  "type": "Full Time",
+                  "salary": "₹12–18 LPA",
+                  "posted": "Posted 2 days ago",
+                  "experience": "3–5 years",
+                  "workplace": "Hybrid",
+                  "department": "Design",
+                  "overview": "We're looking for a Senior UI/UX Designer to craft intuitive, visually compelling, and user-centric experiences for our digital products. You'll work closely with product, engineering, and business stakeholders to solve real user problems and drive product impact.",
+                  "responsibilities": [
+                    "Lead end-to-end design for key product features, from discovery to final handoff.",
+                    "Conduct user research and turn insights into clear design solutions.",
+                    "Create user flows, wireframes, high-fidelity designs, and interactive prototypes.",
+                    "Collaborate with product and engineering teams to ensure high-quality, user-focused delivery."
+                  ],
+                  "requirements": [
+                    "3–5 years of experience in UI/UX design for web and/or mobile products.",
+                    "Strong portfolio showcasing end-to-end design thinking and problem solving.",
+                    "Solid understanding of user research, usability, and interaction design principles.",
+                    "Excellent communication and collaboration skills across cross-functional teams."
+                  ],
+                  "skills": [
+                    "Figma",
+                    "UI Design",
+                    "UX Research",
+                    "Prototyping"
+                  ],
+                  "benefits": [
+                    {
+                      "title": "Flexible hours",
+                      "description": "Manage your time and work with flexibility."
+                    },
+                    {
+                      "title": "Learning budget",
+                      "description": "Annual budget for courses, workshops, and tools."
+                    },
+                    {
+                      "title": "Health coverage",
+                      "description": "Comprehensive health insurance for you and your family."
+                    }
+                  ],
+                  "companyAbout": "Studio North is a product design and technology studio that builds user-first digital products for fast-growing businesses.",
+                  "ctaLabel": "View Job Details",
+                  "href": "/jobs/senior-ui-ux-designer"
+                },
+                {
+                  "id": "hr-business-partner",
+                  "company": "PeopleCore",
+                  "initials": "PC",
+                  "title": "HR Business Partner",
+                  "category": "Human Resources",
+                  "description": "Partner with leadership on talent strategy, engagement, and retention.",
+                  "location": "Mumbai",
+                  "type": "Full Time",
+                  "salary": "₹10–15 LPA",
+                  "posted": "Posted 3 days ago",
+                  "experience": "4–6 years",
+                  "workplace": "On-site",
+                  "department": "Human Resources",
+                  "overview": "PeopleCore is seeking a strategic HR Business Partner to align people initiatives with business objectives. You will advise department heads on workforce planning, performance management, employee relations, and culture building.",
+                  "responsibilities": [
+                    "Partner with senior leaders to design and execute people strategies across business units.",
+                    "Lead quarterly performance review cycles, succession planning, and talent calibration.",
+                    "Drive employee engagement, retention programs, and organizational development initiatives.",
+                    "Ensure HR policy compliance and resolve complex employee relations matters."
+                  ],
+                  "requirements": [
+                    "4–6 years of progressive HRBP experience in a fast-paced corporate or tech environment.",
+                    "Strong knowledge of labor laws, compensation benchmarking, and HR analytics.",
+                    "Excellent interpersonal, coaching, and conflict-resolution skills.",
+                    "MBA or Master's degree in Human Resources preferred."
+                  ],
+                  "skills": [
+                    "HR Strategy",
+                    "Talent Management",
+                    "Employee Relations",
+                    "HR Analytics"
+                  ],
+                  "benefits": [
+                    {
+                      "title": "Flexible hours",
+                      "description": "Manage your time and work with flexibility."
+                    },
+                    {
+                      "title": "Learning budget",
+                      "description": "Annual budget for certifications and workshops."
+                    },
+                    {
+                      "title": "Health coverage",
+                      "description": "Comprehensive health insurance for you and your family."
+                    }
+                  ],
+                  "companyAbout": "PeopleCore helps high-growth enterprises build resilient, people-first workplace cultures across India.",
+                  "ctaLabel": "View Job Details",
+                  "href": "/jobs/hr-business-partner"
+                },
+                {
+                  "id": "full-stack-developer",
+                  "company": "Nexora",
+                  "initials": "NX",
+                  "title": "Full Stack Developer",
+                  "category": "Engineering",
+                  "description": "Build scalable React, Next.js, and Node.js web applications.",
+                  "location": "Remote",
+                  "type": "Remote",
+                  "salary": "₹15–22 LPA",
+                  "posted": "Posted 1 day ago",
+                  "experience": "3–5 years",
+                  "workplace": "Remote",
+                  "department": "Engineering",
+                  "overview": "Nexora is looking for a Full Stack Developer to architect and ship high-performance web applications using React, Next.js, TypeScript, and Node.js. You will own features end-to-end from database schema to polished UI.",
+                  "responsibilities": [
+                    "Design, build, and maintain scalable frontend and backend services using Next.js and Node.js.",
+                    "Collaborate with product managers and designers to translate requirements into clean code.",
+                    "Optimize application performance, accessibility, and database queries.",
+                    "Write automated tests and participate in constructive code reviews."
+                  ],
+                  "requirements": [
+                    "3–5 years of hands-on experience with React, Next.js, TypeScript, and Node.js.",
+                    "Strong proficiency with PostgreSQL or MongoDB and REST/GraphQL APIs.",
+                    "Familiarity with cloud deployments (AWS/Vercel) and CI/CD pipelines.",
+                    "Self-motivated with strong communication skills in a remote-first team."
+                  ],
+                  "skills": [
+                    "Next.js",
+                    "TypeScript",
+                    "Node.js",
+                    "PostgreSQL"
+                  ],
+                  "benefits": [
+                    {
+                      "title": "Remote-first",
+                      "description": "Work from anywhere with home-office setup support."
+                    },
+                    {
+                      "title": "Learning budget",
+                      "description": "Annual stipend for courses, books, and conferences."
+                    },
+                    {
+                      "title": "Health coverage",
+                      "description": "Comprehensive medical insurance for you and family."
+                    }
+                  ],
+                  "companyAbout": "Nexora builds modern SaaS infrastructure and developer tools used by thousands of engineering teams.",
+                  "ctaLabel": "View Job Details",
+                  "href": "/jobs/full-stack-developer"
+                },
+                {
+                  "id": "digital-marketing-manager",
+                  "company": "Orbit Labs",
+                  "initials": "OL",
+                  "title": "Digital Marketing Manager",
+                  "category": "Marketing",
+                  "description": "Drive performance marketing, SEO, and brand growth campaigns.",
+                  "location": "Delhi NCR",
+                  "type": "Full Time",
+                  "salary": "₹8–12 LPA",
+                  "posted": "Posted 4 days ago",
+                  "experience": "3–5 years",
+                  "workplace": "Hybrid",
+                  "department": "Marketing",
+                  "overview": "Orbit Labs is hiring a data-driven Digital Marketing Manager to scale our inbound acquisition, paid media, and content marketing channels. You will own campaign strategy, budget allocation, and conversion optimization.",
+                  "responsibilities": [
+                    "Plan and execute multi-channel campaigns across Google Ads, Meta, LinkedIn, and SEO.",
+                    "Monitor CAC, ROAS, and funnel conversion metrics to optimize campaign performance.",
+                    "Collaborate with content and design teams to launch high-converting landing pages.",
+                    "Manage marketing automation workflows and email nurture sequences."
+                  ],
+                  "requirements": [
+                    "3–5 years of experience in B2B or B2C digital and performance marketing.",
+                    "Hands-on expertise with Google Analytics, Google Ads, Meta Business Suite, and HubSpot.",
+                    "Strong analytical mindset with proven track record of scaling qualified leads.",
+                    "Excellent copywriting and stakeholder communication skills."
+                  ],
+                  "skills": [
+                    "Performance Marketing",
+                    "SEO",
+                    "Google Ads",
+                    "Analytics"
+                  ],
+                  "benefits": [
+                    {
+                      "title": "Flexible hours",
+                      "description": "Hybrid schedule with flexible working hours."
+                    },
+                    {
+                      "title": "Learning budget",
+                      "description": "Annual budget for marketing certifications."
+                    },
+                    {
+                      "title": "Health coverage",
+                      "description": "Comprehensive health insurance for you and your family."
+                    }
+                  ],
+                  "companyAbout": "Orbit Labs is a fast-scaling digital product company helping brands accelerate customer acquisition.",
+                  "ctaLabel": "View Job Details",
+                  "href": "/jobs/digital-marketing-manager"
+                },
+                {
+                  "id": "talent-acquisition-specialist",
+                  "company": "Elevate Group",
+                  "initials": "EG",
+                  "title": "Talent Acquisition Specialist",
+                  "category": "Recruitment",
+                  "description": "Manage end-to-end hiring pipelines for tech and corporate roles.",
+                  "location": "Pune",
+                  "type": "Full Time",
+                  "salary": "₹6–10 LPA",
+                  "posted": "Posted 2 days ago",
+                  "experience": "2–4 years",
+                  "workplace": "Hybrid",
+                  "department": "Talent Acquisition",
+                  "overview": "Elevate Group is looking for a proactive Talent Acquisition Specialist to own full-cycle recruitment across engineering, product, and business functions while delivering an exceptional candidate experience.",
+                  "responsibilities": [
+                    "Partner with hiring managers to define role requirements and interview scorecards.",
+                    "Source passive and active candidates via LinkedIn Recruiter, job boards, and referrals.",
+                    "Screen applicants, coordinate interview loops, and manage offer negotiations.",
+                    "Maintain accurate ATS pipelines and report weekly hiring metrics."
+                  ],
+                  "requirements": [
+                    "2–4 years of experience in end-to-end technical or corporate recruitment.",
+                    "Proficiency with Boolean search, LinkedIn Recruiter, and modern ATS platforms.",
+                    "Strong interpersonal skills and ability to manage multiple requisitions.",
+                    "Track record of meeting time-to-hire and offer-acceptance targets."
+                  ],
+                  "skills": [
+                    "Sourcing",
+                    "LinkedIn Recruiter",
+                    "ATS",
+                    "Stakeholder Management"
+                  ],
+                  "benefits": [
+                    {
+                      "title": "Flexible hours",
+                      "description": "Manage your time and work with flexibility."
+                    },
+                    {
+                      "title": "Performance bonus",
+                      "description": "Quarterly incentives tied to hiring milestones."
+                    },
+                    {
+                      "title": "Health coverage",
+                      "description": "Comprehensive health insurance for you and your family."
+                    }
+                  ],
+                  "companyAbout": "Elevate Group is a multi-sector consulting and technology organization focused on sustainable growth.",
+                  "ctaLabel": "View Job Details",
+                  "href": "/jobs/talent-acquisition-specialist"
+                },
+                {
+                  "id": "business-development-manager",
+                  "company": "Vertex",
+                  "initials": "VX",
+                  "title": "Business Development Manager",
+                  "category": "Sales",
+                  "description": "Expand enterprise client partnerships and drive revenue growth.",
+                  "location": "Hyderabad",
+                  "type": "Full Time",
+                  "salary": "₹10–16 LPA",
+                  "posted": "Posted 3 days ago",
+                  "experience": "4–7 years",
+                  "workplace": "On-site",
+                  "department": "Sales & Partnerships",
+                  "overview": "Vertex is seeking a results-oriented Business Development Manager to identify new enterprise opportunities, build executive relationships, and close strategic partnerships across India.",
+                  "responsibilities": [
+                    "Identify, qualify, and close new B2B enterprise accounts to exceed quarterly revenue targets.",
+                    "Build and nurture long-term relationships with CXOs and key decision-makers.",
+                    "Prepare tailored proposals, lead product demos, and negotiate commercial contracts.",
+                    "Collaborate with delivery and marketing teams to ensure seamless client onboarding."
+                  ],
+                  "requirements": [
+                    "4–7 years of proven B2B sales or business development experience.",
+                    "Strong track record of consistently achieving or exceeding sales quotas.",
+                    "Excellent presentation, negotiation, and CRM (Salesforce/HubSpot) skills.",
+                    "Willingness to travel for key client meetings when required."
+                  ],
+                  "skills": [
+                    "Enterprise Sales",
+                    "Negotiation",
+                    "CRM",
+                    "Account Management"
+                  ],
+                  "benefits": [
+                    {
+                      "title": "Uncapped incentives",
+                      "description": "Competitive commission structure on closed deals."
+                    },
+                    {
+                      "title": "Travel allowance",
+                      "description": "Full reimbursement for client travel and meetings."
+                    },
+                    {
+                      "title": "Health coverage",
+                      "description": "Comprehensive health insurance for you and your family."
+                    }
+                  ],
+                  "companyAbout": "Vertex delivers enterprise technology and workforce solutions to Fortune 500 and high-growth companies.",
+                  "ctaLabel": "View Job Details",
+                  "href": "/jobs/business-development-manager"
+                }
+              ]
+            },
+            "blog": {
+              "eyebrow": "INSIGHTS & ARTICLES",
+              "title": "Latest From Our Recruitment Blog",
+              "subtitle": "Actionable hiring strategies, market trends, and career advice from our specialists.",
+              "posts": [
+                {
+                  "slug": "how-to-reduce-time-to-hire-without-compromising-quality",
+                  "title": "How to Reduce Time-to-Hire Without Compromising Quality",
+                  "category": "Hiring Strategy",
+                  "date": "Dec 08, 2026",
+                  "readTime": "5 min read",
+                  "author": "Ananya Verma",
+                  "authorRole": "Head of Talent Advisory",
+                  "image": "/images/hero.webp",
+                  "excerpt": "Structured scorecards, pre-vetted talent pools, and aligned interview loops can cut hiring timelines by 40%.",
+                  "content": [
+                    "Fast-growing teams often face a difficult trade-off: move too slowly and lose top candidates to competing offers, or rush the process and risk a costly mis-hire.",
+                    "The key to speeding up recruitment without lowering your bar lies in preparation before the role even goes live. Clear role scorecards, calibrated must-have vs. nice-to-have criteria, and a 48-hour feedback SLA between hiring managers and recruiters eliminate the biggest bottlenecks.",
+                    "At TalentZen, we pair proactive talent mapping with structured competency interviews so your team only meets candidates who are genuinely aligned with both the role and your culture."
+                  ]
+                },
+                {
+                  "slug": "executive-search-vs-contingent-hiring-which-do-you-need",
+                  "title": "Executive Search vs. Contingent Hiring: Which Do You Need?",
+                  "category": "Leadership",
+                  "date": "Nov 26, 2026",
+                  "readTime": "4 min read",
+                  "author": "Rohan Kulkarni",
+                  "authorRole": "Principal Consultant",
+                  "image": "/images/about.webp",
+                  "excerpt": "Understanding when to invest in retained executive search versus agile contingent recruitment for your next key hire.",
+                  "content": [
+                    "Not every open role requires the same recruitment model. While contingent hiring works well for mid-level or high-volume roles with active applicants, senior leadership positions demand a discreet, research-driven approach.",
+                    "Retained executive search gives you dedicated market mapping, confidential outreach to passive leaders, and deep cultural assessment—ensuring you land executives who can shape your next stage of growth.",
+                    "Choosing the right model saves both time and budget while protecting your employer brand in competitive markets."
+                  ]
+                },
+                {
+                  "slug": "building-high-retention-tech-teams-in-2026",
+                  "title": "Building High-Retention Tech Teams in 2026",
+                  "category": "IT & Tech",
+                  "date": "Nov 14, 2026",
+                  "readTime": "6 min read",
+                  "author": "Meera Nair",
+                  "authorRole": "Tech Recruitment Lead",
+                  "image": "/images/industry-it.webp",
+                  "excerpt": "Why compensation alone no longer retains engineering talent—and what top employers are doing differently.",
+                  "content": [
+                    "Technical talent today evaluates opportunities holistically: engineering autonomy, product impact, mentorship, and flexible work models matter just as much as base salary.",
+                    "Companies with the highest retention rates invest in transparent career ladders and clear onboarding milestones during the first 90 days.",
+                    "Our tech recruitment practice helps startups and enterprises craft compelling value propositions that attract and retain top engineers."
+                  ]
+                },
+                {
+                  "slug": "contract-staffing-for-agile-project-delivery",
+                  "title": "Using Contract Staffing for Agile Project Delivery",
+                  "category": "Workforce",
+                  "date": "Oct 30, 2026",
+                  "readTime": "4 min read",
+                  "author": "Vikram Sethi",
+                  "authorRole": "Staffing Operations",
+                  "image": "/images/industry-finance.webp",
+                  "excerpt": "How flexible contract specialists help businesses scale specialized capabilities on demand.",
+                  "content": [
+                    "When launching a new product, migrating cloud infrastructure, or navigating seasonal demand, waiting months for a permanent headcount approval isn't practical.",
+                    "Contract staffing provides immediate access to vetted specialists with end-to-end compliance and payroll handled seamlessly.",
+                    "Many organizations also use contract-to-hire pathways to evaluate real-world collaboration before making a long-term commitment."
+                  ]
+                }
+              ]
+            },
+            "contact": {
+              "eyebrow": "GET IN TOUCH",
+              "title": "Partner With TalentZen",
+              "subtitle": "Whether you are scaling a team or exploring your next career move, our recruitment specialists are ready to help.",
+              "phone": "+91 98765 43210",
+              "email": "hello@talentzen.in",
+              "address": "Level 8, Prestige Trade Tower, Bengaluru 560001",
+              "hours": "Mon – Fri: 9:30 AM – 6:30 PM IST"
+            }
+          }
+        }
+      }
+    }
+  }
+}
