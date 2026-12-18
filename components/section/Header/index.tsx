@@ -104,10 +104,10 @@ export default function Header({ data }: HeaderProps) {
                           <Link
                             key={child.label}
                             href={child.href}
-                            className="flex items-center justify-between px-3.5 py-2.5 rounded-lg text-sm font-medium text-slate-700 hover:bg-[#eef7f6] hover:text-[#0f766e] transition-colors"
+                            className="flex items-center justify-start gap-2.5 px-3.5 py-2.5 rounded-lg text-sm font-medium text-slate-700 hover:bg-[#eef7f6] hover:text-[#0f766e] transition-colors"
                           >
+                            <span className="w-1.5 h-1.5 rounded-full bg-[#0f766e] shrink-0" />
                             <span>{child.label}</span>
-                            <span className="w-1.5 h-1.5 rounded-full bg-[#0f766e] opacity-0 scale-0 group-hover:opacity-100 group-hover:scale-100 transition-all duration-200" />
                           </Link>
                         )
                       )}
